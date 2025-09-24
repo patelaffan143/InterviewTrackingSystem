@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interview Tracking System</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  
+  <style type="text/css">
+    body
+    {
+        background-image:url(reg2.jpg);
+        background-size:1400px 660px;
+    }
+   
+  .btn:hover 
+  {
+        box-shadow: 0 0 10px 0 #9445b2 inset, 0 0 20px 2px #9445b2;
+        border: 3px solid #9445b2;
+  }
+  .btn{
+                    font-weight: 400;
+                    font-weight: bold;
+                    width: 130px;
+                    background: #f2f2f2;
+                    background: -webkit-linear-gradient(left, #9445b2,#fa4299);
+                    border-radius: 50px;
+                    color:white;
+             }
+  b{
+  text-shadow: 0 0 6px #fff, 0 0 8px #fff;
+}
+  </style>
+  <script type="text/javascript">
+    function validation()
+    {
+      var x=document.forms[0].elements[0].value;
+      if(x==null|| x=="")
+      {
+            document.getElementById("name").innerHTML="<font color=red>fill your full name</font>";
+            return false;
+      }
+      var y=document.forms[0].elements[1].value;
+      if(y==null|| y=="")
+      {
+            document.getElementById("email").innerHTML="<font color=red>fill Email ID</font>";
+            return false;
+      }
+      var p=document.forms[0].elements[2].value;
+      if(p==null|| p=="")
+      {
+            document.getElementById("pass").innerHTML="<font color=red>fill password</font>";
+            return false;
+      }
+      if(p.length<9)
+      {
+            document.getElementById("pass").innerHTML="<font color=red>password length must be more than 8 characters</font>";
+            return false;
+      }
+      var q=document.forms[0].elements[3].value;
+      if(q==null|| q=="")
+      {
+            document.getElementById("cpass").innerHTML="<font color=red>fill confirm password</font>";
+            return false;
+      }
+      if(q.length<9)
+      {
+            document.getElementById("cpass").innerHTML="<font color=red>password length must be more than 8 characters</font>";
+            return false;
+      }
+      if(p!=q)
+      {
+            document.getElementById("cpass").innerHTML="<font color=red>password Mismatch</font>";
+            return false; 
+      }
+      var t=document.forms[0].elements[4].value;
+      if(t==null||t=="")
+      {
+            document.getElementById("mobileno").innerHTML="<font color=red>Fill Mobile number";
+            return false;
+      }
+      if(t.length!=10)
+      {
+            document.getElementById("mobileno").innerHTML="<font color=red>Length must be 10";
+            return false;
+      }
+      if(isNaN(t))
+      {
+            document.getElementById("mobileno").innerHTML="<font color=red>Only numeric value allowed";
+            return false;
+      }
+      var u=document.forms[0].elements[5].value;
+      if(u==null||u=="")
+      {
+            document.getElementById("Aadhaarno").innerHTML="<font color=red>Fill Adhaar Card Number";
+            return false;
+      }
+      if(u.length!=12)
+      {
+            document.getElementById("Aadhaarno").innerHTML="<font color=red>Aadhaar number must be 12 digits</font>";
+            return false;
+      }
+      if(isNaN(u))
+      {
+            document.getElementById("Aadhaarno").innerHTML="<font color=red>Only numeric value allowed";
+            return false;
+      }
+      var r=document.forms[0].elements[6].value;
+      if(r==null||r=="")
+      {
+            document.getElementById("dob").innerHTML="<font color=red>Select Date of birth";
+            return false;
+      }
+      var s=document.forms[0].elements[7].value;
+      if(s==null||s=="")
+      {
+            document.getElementById("ad").innerHTML="<font color=red>Fill Address";
+            return false;
+      }
+      var v=document.forms[0].elements[10].value;
+      if(v==null||v=="")
+      {
+            document.getElementById("payment_mode").innerHTML="<font color=red>Select Mode of Payment";
+            return false;
+      }
+      var w=document.forms[0].elements[11].value;    
+      if(w==null||w=="")
+      {
+            document.getElementById("TransactionID").innerHTML="<font color=red>Fill Transaction ID";
+            return false;
+      }
+
+      return true;
+    }
+    function transfer()
+    {
+        
+         var x=document.getElementById("add");
+         if(x.checked==true)
+         {
+           document.forms[0].elements[9].value=document.forms[0].elements[7].value;
+         }
+         if(x.checked==false)
+         {
+           document.forms[0].elements[9].value="";
+         }
+    }
+  </script>
+</head>
+<body>
+      <h2 align="center"><font color="">HR Registration</font></h2>
+        <form action="hrregisteration.jsp" onsubmit="return validation()">
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-4"><h4><font color="#a3297a" size="4"><b>Fullname</b></font><font color="#ff0000" size="4"><sup>*</sup></font></h4></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>First Name</b></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Middel Name</b></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Last Name</b></font></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-9"><input type="text" name="txtname" placeholder="Enter Fullname" class="form-control"><p id="name"></p></div>
+              <div class="col-lg-3"></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Email ID</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Password</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Confirm Password</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><input type="Email" name="txtemail" placeholder="Enter Email ID" class="form-control"><p id="email" required></p></div>
+              <div class="col-lg-3"><input type="Password" name="txtpass" placeholder="Enter Password" class="form-control"><p id="pass"></p></div>
+              <div class="col-lg-3"><input type="Password" name="txtcpass" placeholder="Enter confirm Password" class="form-control"><p id="cpass"></p></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Mobile Number</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Aadhaar Number</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Date of Birth</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><input type="text" name="txtmobileno" placeholder="Enter Mobile Number" class="form-control" pattern="[6789][]0-9]{9}" title="please Enter valid phone Number"><p id="mobileno"></p></div>
+              <div class="col-lg-3"><input type="text" name="txtadhno" placeholder="Enter Aadhaar Number" class="form-control"><p id="Aadhaarno"></p></div>
+              <div class="col-lg-3"><input type="Date" name="txtdob" class="form-control"><p id="dob"></p></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Current Address</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+              <div class="col-lg-3"></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Permanent Address</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><textarea rows="3" cols="3" name="txtcadd" class="form-control"></textarea><p id="ad"></p></div>
+              <div class="col-lg-3" align="center"><font color="#a3297a" size="4"><b>Same</b></font>&nbsp;<input type="checkbox" name="chk1" id="add" onclick="transfer()"></div>
+              <div class="col-lg-3"><textarea rows="3" cols="3" name="txtpadd" class="form-control"></textarea></div>
+            </div>
+            <br>
+            <br>
+            <div class="row">
+              <div class="col-lg-4"></div>
+              <div class="col-lg-3"><input type="submit" value="Submit" class="btn btn-primary btn-lg">&nbsp;&nbsp;&nbsp;&nbsp;<a href="body.html" class="btn btn-primary btn-lg">Home</a></div>
+               <div class="col-lg-2"></div></div>
+            </div>
+           
+        </form>
+</body>
+</html>

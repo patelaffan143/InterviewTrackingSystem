@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interview Tracking System</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  
+  <style type="text/css">
+    body
+    {
+        background-image:url(ad20.jpg);
+        background-size:cover;
+    }
+    .btn:hover 
+  {
+        box-shadow: 0 0 10px 0 #9445b2 inset, 0 0 20px 2px #9445b2;
+        border: 3px solid #9445b2;
+  }
+  .btn{
+                    font-weight: 400;
+                    font-weight: bold;
+                    width: 130px;
+                    background: #f2f2f2;
+                    background: -webkit-linear-gradient(left, #9445b2,#fa4299);
+                    border-radius: 50px;
+             }
+  b{
+  text-shadow: 0 0 6px #fff, 0 0 8px #fff;
+}
+.wrapper{
+   padding: 10px;
+  background-color: rgba(0, 0, 0, 0.20);
+}
+  </style>
+  <script type="text/javascript">
+    function validation()
+    {
+      var a=document.forms[0].elements[0].value;
+      if(a==null|| a=="")
+      {
+            document.getElementById("name").innerHTML="<font color=red>fill your full name</font>";
+            return false;
+      }
+      var b=document.forms[0].elements[1].value;
+      if(b==null|| b=="")
+      {
+            document.getElementById("email").innerHTML="<font color=red>fill Email ID</font>";
+            return false;
+      }
+      var c=document.forms[0].elements[2].value;
+      if(c==null||c=="")
+      {
+            document.getElementById("mobileno").innerHTML="<font color=red>Fill Mobile number";
+            return false;
+      }
+      if(c.length!=10)
+      {
+            document.getElementById("mobileno").innerHTML="<font color=red>Length must be 10";
+            return false;
+      }
+      if(isNaN(c))
+      {
+            document.getElementById("mobileno").innerHTML="<font color=red>Only numeric value allowed";
+            return false;
+      }
+      var d=document.forms[0].elements[3].value;
+      if(d==null||d=="")
+      {
+            document.getElementById("Aadhaarno").innerHTML="<font color=red>Fill Adhaar Card Number";
+            return false;
+      }
+      if(d.length!=12)
+      {
+            document.getElementById("Aadhaarno").innerHTML="<font color=red>Aadhaar number must be 12 digits</font>";
+            return false;
+      }
+      if(isNaN(d))
+      {
+            document.getElementById("Aadhaarno").innerHTML="<font color=red>Only numeric value allowed";
+            return false;
+      }
+      var e=document.forms[0].elements[4].value;
+      if(e==null||e=="")
+      {
+            document.getElementById("ad").innerHTML="<font color=red>Fill Address";
+            return false;
+      }
+      var f=document.forms[0].elements[5].value;
+      if(f=="Select an Option"||f==null||f=="")
+      {
+            document.getElementById("gender").innerHTML="<font color=red>Select Gender";
+            return false;
+      }
+      var g=document.forms[0].elements[6].value;
+      if(g==null||g=="")
+      {
+            document.getElementById("dob").innerHTML="<font color=red>Select Date of birth";
+            return false;
+      }
+      var h=document.forms[0].elements[7].value;    
+      if(h==null||h=="")
+      {
+            document.getElementById("university").innerHTML="<font color=red>Please fill board/university";
+            return false;
+      }
+      var i=document.forms[0].elements[8].value;    
+      if(i==null||i=="")
+      {
+            document.getElementById("Percentage").innerHTML="<font color=red>Please fill Percentage";
+            return false;
+      }
+      var j=document.forms[0].elements[9].value;    
+      if(j==null||j=="")
+      {
+            document.getElementById("hscdiplo").innerHTML="<font color=red>select any one option";
+            return false;
+      }
+      var k=document.forms[0].elements[10].value;    
+      if(k==null||k=="")
+      {
+            document.getElementById("universityhd").innerHTML="<font color=red>please fill board/university";
+            return false;
+      }
+      var l=document.forms[0].elements[11].value;    
+      if(l==null||l=="")
+      {
+            document.getElementById("Percentagehd").innerHTML="<font color=red>please fill Percentage";
+            return false;
+      }
+      var m=document.forms[0].elements[12].value;    
+      if(m==null||m=="")
+      {
+            document.getElementById("course").innerHTML="<font color=red>Select any one course";
+            return false;
+      }
+      var n=document.forms[0].elements[13].value;    
+      if(n==null||n=="")
+      {
+            document.getElementById("universityg").innerHTML="<font color=red>please fill board/university";
+            return false;
+      }
+      var o=document.forms[0].elements[14].value;    
+      if(o==null||o=="")
+      {
+            document.getElementById("Percentageg").innerHTML="<font color=red>Please fill Percentage";
+            return false;
+      }
+
+
+
+      return true;
+    }
+  </script>
+</head>
+<body>
+  <div class="container-fluid">
+      <h2 align="center"><font color="#a3297a" size="5"><b>Add Candidate</b></font></h2>
+      
+        <form action="candidate.jsp" onsubmit="return validation()">
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><font color="#a3297a" size="4"><b>Full Name:</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>First Name</b></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Middel Name</b></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Last Name</b></font></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-9"><input type="text" name="txtname" placeholder="Enter Fullname" class="form-control"><p id="name"></p></div>
+              <div class="col-lg-3"></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Email ID</b></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Mobile Number</b></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Aadhaar Number</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><input type="Email" name="txtemail" placeholder="Enter Email ID" class="form-control"><p id="email" required></p></div>
+              <div class="col-lg-3"><input type="text" name="txtmobileno" placeholder="Enter Mobile Number" class="form-control" pattern="[6789][]0-9]{9}" title="please Enter valid phone Number"><p id="mobileno"></p></div>
+              <div class="col-lg-3"><input type="text" name="txtadhno" placeholder="Enter Aadhaar Number" class="form-control"><p id="Aadhaarno"></p></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Address</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Gender</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Date of Birth</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><textarea rows="2" cols="2" class="form-control" name="add"></textarea><p id="ad"></p></div>
+              <div class="col-lg-3">
+                  <select class="form-control" name="gender" >
+                    <option value="none" selected disabled hidden>Select an Option</option>
+                    <option>Female</option>
+                    <option>Male</option>
+                    <option>Other</option>
+                  </select>
+                  <p id="gender"></p>
+              </div>
+              <div class="col-lg-3"><input type="Date" name="txtdob" class="form-control"><p id="dob"></p></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><font color="#a3297a" size="4"><b>SSC Details:</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Board/University</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Percentage</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"></div>
+              <div class="col-lg-3"><input type="text" name="txtuni" class="form-control" placeholder="Enter Board/University" class="form-control"><p id="university"></p></div>
+            <div class="col-lg-3"><input type="text" name="txtper" placeholder="Enter Percentage" class="form-control"><p id="Percentage"></p></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><font color="#a3297a" size="4"><b>HSC/Diploma Details:</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Select HSC/Diploma</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Board/University</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Percentage</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3">
+                <select class="form-control" name="hscdip" >
+                    <option value="none" selected disabled hidden>Select an Option</option>
+                    <option>HSC</option>
+                    <!--<option>Diploma</option>-->
+                    <option>Diploma in Computer Science Engineering</option>
+                    <option>Diploma in Electronics and Communication Engineering</option>
+                    <option>Diploma in Mechanical Engineering</option>
+                    <option>Diploma in Electrical Engineering</option>
+                    <option>Diploma in Civil Engineering</option>
+                    <option>Other</option>
+                  </select>
+                  <p id="hscdiplo"></p>
+              </div>
+              <div class="col-lg-3"><input type="text" name="txtunihd" class="form-control" placeholder="Enter Board/University" class="form-control"><p id="universityhd"></p></div>
+            <div class="col-lg-3"><input type="text" name="txtperhd" placeholder="Enter Percentage" class="form-control"><p id="Percentagehd"></p></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><font color="#a3297a" size="4"><b>Graduation:</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Course Name</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Board/University</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Percentage</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3">
+                <select class="form-control" name="coursename" >
+                    <option value="none" selected disabled hidden>Select an Option</option>
+                    <option>BCA- Bachelor of Computer Applications</option>
+                    <option>BA- Bachelor of Arts</option>
+                    <option>BBA- Bachelor of Business Administration</option>
+                    <option>BSC- Bachelor of Science</option>
+                    <option>B.Com- Bachelor of Commerce</option>
+                    <option>BCS- Bachelor of Computer Science</option>
+                    <option>B.Tech- Civil Engineering</option>
+                    <option>B.Tech- Computer Science and Engineering</option>
+                    <option>B.Tech- Electrical and Electronics Engineering</option>
+                    <option>B.Tech- Mechanical Engineering</option>
+                    <option>B.Tech- Electronics & Communication</option>
+                    <option>B.E- Civil Engineering</option>
+                    <option>B.E- Computer Science </option>
+                    <option>B.E- Electrical and Electronics Engineering</option>
+                    <option>B.E- Mechanical Engineering</option>
+                    <option>Other</option>
+                  </select>
+                  <p id="course"></p>
+              </div>
+              <div class="col-lg-3"><input type="text" name="txtunig" class="form-control" placeholder="Enter Board/University" class="form-control"><p id="universityg"></p></div>
+            <div class="col-lg-3"><input type="text" name="txtperg" placeholder="Enter Percentage" class="form-control"><p id="Percentageg"></p></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><font color="#a3297a" size="4"><b>Post Graduation:</b></font></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Course Name</b></font><font color="#ff0000" size="4"></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Board/University</b></font><font color="#ff0000" size="4"></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Percentage</b></font><font color="#ff0000" size="4"></font></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3">
+                <select class="form-control" name="coursenamep" >
+                    <option value="none" selected disabled hidden>Select an Option</option>
+                    <option>MCA- Master of Computer Applications</option>
+                    <option>MA- Master of Arts</option>
+                    <option>MBA- Master of Business Administration</option>
+                    <option>MSC- Master of Science</option>
+                    <option>M.Com- Master of Commerce</option>
+                    <option>MCS- Master of Computer Science</option>
+                    <option>M.Tech- Civil Engineering</option>
+                    <option>M.Tech- Computer Science and Engineering</option>
+                    <option>M.Tech- Electrical and Electronics Engineering</option>
+                    <option>M.Tech- Mechanical Engineering</option>
+                    <option>M.Tech- Electronics & Communication</option>
+                    <option>M.E- Civil Engineering</option>
+                    <option>M.E- Computer Science </option>
+                    <option>M.E- Electrical and Electronics Engineering</option>
+                    <option>M.E- Mechanical Engineering</option>
+                    <option>Other</option>
+                  </select>
+                  <p id="coursep"></p>
+              </div>
+              <div class="col-lg-3"><input type="text" name="txtunip" class="form-control" placeholder="Enter Board/University" class="form-control"><p id="universityp"></p></div>
+            <div class="col-lg-3"><input type="text" name="txtperp" placeholder="Enter Percentage" class="form-control"><p id="Percentagep"></p></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"><font color="#a3297a" size="4"><b>Aptitude Marks:</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+              <div class="col-lg-3"><font color="#a3297a" size="3"><b>Percentage</b></font><font color="#ff0000" size="4"><sup>*</sup></font></div>
+              <div class="col-lg-3"></div>
+            </div>
+            <div class="row">
+              <div class="col-lg-1"></div>
+              <div class="col-lg-3"></div>
+              <div class="col-lg-3"><input type="text" name="txtperapty" placeholder="Enter Percentage" class="form-control">  <p id="grade"></p></div>
+            </div>
+            
+
+            <br>
+            <div class="row">
+              <div class="col-lg-4"></div>
+              <div class="col-lg-3"><input type="submit" value="Submit" class="btn btn-primary btn-lg">&nbsp;&nbsp;<a href="admindashboard.jsp" class="btn btn-primary btn-lg ">Dashboard</a></div>
+               <div class="col-lg-2"></div></div>
+            </div>
+        </form>
+      </div>
+</body>
+</html>

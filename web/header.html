@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Bootstrap Example</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <script src='https://kit.fontawesome.com/a076d05399.js' crossorigin='anonymous'></script>
+ <style type="text/css">
+      a:hover {
+    color: #0ff;
+    text-shadow: 0 0 10px #0ff,
+    0 0 20px #0ff,
+    0 0 40px #0ff,
+    0 0 80px #0ff,
+    0 0 160px #0ff;
+}
+.navbar-header
+{
+            /*width: 100%;
+            margin: auto;*/
+            padding: 1px 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+}
+        .logo
+        {
+            cursor: pointer;
+        }
+        .navbar-header ul li
+        {
+            list-style: none;
+            display: inline-block;
+            margin: 0 6px;
+            position: relative;
+        }
+        .navbar-header ul li a
+        {
+            text-decoration: none;
+            color: #fff;
+            text-transform: uppercase;
+        }
+        .navbar-header ul li::after
+        {
+            content: '';
+            height: 3px;
+            width: 0;
+            background:/* linear-gradient(225deg,#e91e63,#03a9f4);*/#0ff;
+            position: absolute;
+            left: 0;
+            bottom: -10px;
+            transition: 0.5s;
+        }
+        .navbar-header ul li:hover::after
+        {
+            width: 100%;
+        }
+    
+  </style>
+</head>
+<body style="background-color:black">
+  
+<nav class="navbar navbar-inverse">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <a class="navbar-brand"><font color="#ffcc00" > &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="logo1.png" width="130" height="40" ALT="align box" ALIGN=CENTER><br><span style="font-weight: bold;color: red; ">I</span>nterview <span style="font-weight: bold;color: red;">T</span>racking <span style="font-weight: bold;color: red;">S</span>ystem</font></a>
+    
+
+    <ul >
+      <li class="active"><a href="body.html" target="b"><font color=cyan><span class="glyphicon glyphicon-home"></span>&nbsp;Home</font></a></li>
+      <li><a href="hrregisteration.html" target="b"><font color=cyan><span class="glyphicon glyphicon-list-alt"></span>&nbsp;HR Registration</font></a></li>
+      <li><a href="techregisteration.html" target="b"><font color=cyan><span class="glyphicon glyphicon-list-alt"></span>&nbsp;Tech Registration</font></a></li>
+      <li><a href="aboutus.html" target="b"><font color=cyan><span  class="glyphicon glyphicon-user"></span>&nbsp;AboutUs</font></a></li>
+    </ul>
+      
+     
+    <ul align="right">    
+      
+      <li><a href="adminlogin.html" target="b"><font color=cyan><span class="glyphicon glyphicon-log-in"></span> Admin Login</font></a></li>
+      <li><a href="techlogin.html" target="b"><font color=cyan><span class="glyphicon glyphicon-log-in"></span> Tech Login</font></a></li>
+      <li><a href="hrlogin.html" target="b"><font color=cyan><span class="glyphicon glyphicon-log-in"></span> HR Login</font></a></li> 
+    </ul>
+  </div>
+ </div>
+</nav>
+  
+
+</body>
+</html>

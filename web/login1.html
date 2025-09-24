@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+		<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+	<title>Interview Tracking System</title>
+	<style type="text/css">
+		body{
+					background-image:url(loginimg2.png);
+					background-size:1250px 560px;
+		}
+	.button {
+  width: 130px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  text-align: center;
+  color: #000;
+  text-transform: uppercase;
+  font-weight: 100;
+  cursor: pointer;
+  display: inline-block;
+}
+.button-1 {
+  background-color: transparent;
+  border: 3px solid #cc3399;
+  border-radius: 50px;
+  -webkit-transition: all .15s ease-in-out;
+  transition: all .15s ease-in-out;
+  color: #cc3399;
+}
+.button-1:hover {
+  box-shadow: 0 0 10px 0 #a3297a inset, 0 0 20px 2px #a3297a;
+  border: 3px solid #a3297a;
+}
+
+</style>
+
+<script type="text/javascript">
+    function validation() 
+    {
+      var x=document.forms[0].elements[0].value;
+      if(x==null|| x=="")
+      {
+        document.getElementById("name").innerHTML="<font color=red>fill your name</font>";
+        return false;
+      }
+      var y=document.forms[0].elements[1].value;
+      if(y==null|| y=="")
+      {
+        document.getElementById("pass").innerHTML="<font color=red>fill password</font>";
+        return false;
+      }
+    }
+  </script>
+</head>
+<body>
+	<!--<h2 align="center"><font color="#a3297a">Customer Login</font></h2>-->
+ 	<form action="loginvalidation.jsp" method="post" onsubmit="return validation()">
+ 		<div class="row"></div>
+ 		<div class="row"></div>
+ 		<div class="row"></div>
+ 		<br><br>
+ 		<div class="row">
+ 			
+ 			<div class="col-lg-6"></div>
+ 			<div class="col-lg-4"><h2 align="center"><font color="#a3297a">Admin Login</font></h2></div>
+ 			<div class="col-lg-2"></div>
+ 		</div>
+ 	
+
+ 		<div class="row">
+ 			
+ 			<div class="col-lg-6"></div>
+ 			<div class="col-lg-4"><font color="#cc3399"><h4><span class="glyphicon glyphicon-user"></span>Username</font><font color="#ff0000"><sup>*</sup></font></h4></div>
+ 			<div class="col-lg-2"></div>
+ 		</div>
+ 		<div class="row">
+ 			
+ 			<div class="col-lg-6"></div>
+ 			<div class="col-lg-4"><input type="text" name="txtuname" placeholder="Enter Username" class="form-control"><p id="name"></p></div>
+ 			<div class="col-lg-2"></div>
+ 		</div>
+ 		<div class="row">
+ 			
+ 			<div class="col-lg-6"></div>
+ 			<div class="col-lg-4"><font color="#cc3399"><h4><span class="glyphicon glyphicon-lock"></span> Password</font><font color="#ff0000"><sup>*</sup></font></h4></div>
+ 			<div class="col-lg-2"></div>
+ 		</div>
+ 		<div class="row">
+ 			
+ 			<div class="col-lg-6"></div>
+ 			<div class="col-lg-4"><input type="Password" name="txtpass" placeholder="Enter Password" class="form-control"><p id="pass"></p></div>
+ 			<div class="col-lg-2"></div>
+ 		</div><br>
+ 		<div class="row">
+
+ 			<div class="col-lg-6"></div>
+ 			<div class="col-lg-4">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<input type="submit" name="btnsub" value="Sign in" class="button button-1">&nbsp;&nbsp;&nbsp;&nbsp;
+ 			<a href="body.html" class="button button-1">Home</a></div>
+ 			<div class="col-lg-2"></div>
+ 		</div>
+
+ 	</form>
+</body>
+</html>
